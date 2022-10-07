@@ -11,8 +11,8 @@
     "swiper": "^8.4.2"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build"
+    "dev": "node init && vite",
+    "build": "node init && vite build"
   },
   "eslintConfig": {
     "extends": [
